@@ -1,0 +1,23 @@
+ESTRUCTURA DE ARCHIVOS VELSA WEB
+=================================
+
+velsa-web/
+├── index.html          ← LISTO COMPLETO
+└── images/
+    ├── trabajo-1.jpg   ← AGREGA TU FOTO DE PORTFOLIO (horizontal 16:9)
+    └── trabajo-2.jpg   ← AGREGA TU FOTO DE PORTFOLIO (vertical 3:4)
+
+VIDEO: Ya apunta a Google Drive automáticamente.
+Solo asegúrate de que el archivo en Drive sea "público" (Anyone with the link).
+
+FORMULARIO DE CONTACTO:
+1. Ve a formspree.io, crea cuenta gratis
+2. Crea un form y copia tu ID (ej: xbjvkpqr)
+3. En index.html busca: TU_ID_AQUI
+4. Reemplázalo con tu ID real
+
+PUBLICAR EN GITHUB PAGES:
+1. github.com → New repository → "velsa-web" → Public
+2. Upload files → arrastra esta carpeta
+3. Settings → Pages → Branch: main → Save
+4. URL lista en ~2 minutos
